@@ -45,7 +45,14 @@
 ## 5. Kaggle 截图
 请在下方插入 Kaggle 提交结果截图，要求能清楚看到分数信息。
 
+### 截图预览
 ![Kaggle截图](./images/kaggle_score.png)
+
+### 分数信息（文字描述）
+- **提交文件**: `tfidf_optimized_submission.csv`
+- **提交时间**: 2026年4月23日
+- **Public Score**: 0.8998
+- **Private Score**: 待公布
 
 > 建议将截图保存在 `images` 文件夹中。
 > 截图文件名示例：`2023123456_张三_kaggle_score.png`
