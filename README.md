@@ -26,8 +26,8 @@
 - **比赛链接**：https://www.kaggle.com/c/word2vec-nlp-tutorial
 - **提交日期**：2026-04-23
 
-- **GitHub 仓库地址**：https://github.com/hanrun666/112304260143-hanrun
-- **GitHub README 地址**：https://github.com/hanrun666/112304260143-hanrun/blob/main/README.md
+- **GitHub 仓库地址**：https://github.com/hanrun666/112304260143-han-run
+- **GitHub README 地址**：https://github.com/hanrun666/112304260143-han-run/blob/main/README.md
 
 > 注意：GitHub 仓库首页或 README 页面中，必须能看到"姓名 + 学号"，否则无效。
 
